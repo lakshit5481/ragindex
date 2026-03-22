@@ -1,0 +1,37 @@
+# ============================================================
+# RAGIndex — Cloud Deployment Requirements (loose versions)
+# ============================================================
+
+# Core RAG Framework
+llama-index
+llama-index-core
+
+# LLM — Groq (cloud, free)
+llama-index-llms-groq
+groq
+
+# Embeddings — HuggingFace
+llama-index-embeddings-huggingface
+huggingface-hub
+
+# Vector Store — Redis Cloud
+llama-index-vector-stores-redis
+redis[hiredis]
+redisvl
+
+# Document Loading
+pypdf
+python-docx
+pytesseract
+Pillow
+pdf2image
+
+# UI
+streamlit
+
+# Utilities
+python-dotenv
+pydantic
+pydantic-settings
+loguru
+tenacity
